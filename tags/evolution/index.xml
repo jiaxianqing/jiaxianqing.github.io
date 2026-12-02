@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Fri, 23 Oct 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://plant-idea.cc/tags/evolution/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>PhytoStress - a new resource released!</title>
+				<link>https://plant-idea.cc/phytostress-a-new-resource-released/</link>
+				<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://plant-idea.cc/phytostress-a-new-resource-released/</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;The &lt;strong&gt;PhytoStress&lt;/strong&gt; database is released now. Welcome to visit, test, and provide feedback. Contacted by &lt;a href=&#34;https://plant-idea.cc/members/#xianqing-jia&#34;&gt;&lt;strong&gt;Xianqing&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;&lt;strong&gt;PhytoStress&lt;/strong&gt; is an integrative multi-omics database designed to facilitate the exploration of plant responses to abiotic stresses. It integrates gene expression, alternative splicing, and orthogroup information across 28 plant species and seven abiotic stresses. The platform provides interactive tools for differential expression analysis, functional enrichment, cross-stress comparisons, and integrative analysis of transcriptional and alternative splicing responses. &lt;strong&gt;PhytoStress&lt;/strong&gt; aims to facilitate the identification of conserved and species-specific stress response mechanisms and provide a valuable resource for plant environmental adaptation research.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Congrats to Yuhang and others!</title>
 				<link>https://plant-idea.cc/congrats-to-yuhang-and-others/</link>

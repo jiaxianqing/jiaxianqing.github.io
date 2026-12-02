@@ -23,7 +23,10 @@
     const matched=members.filter(card=>(card.dataset.search||'').toLowerCase().includes(term));
     memberButtons.forEach(btn=>{
       const category=btn.dataset.memberFilter;
-      const n=category==='all'?matched.length:matched.filter(card=>card.closest('.member-group')?.dataset.group===category).length;
+      const n=matched.filter(card=>{
+        const group=card.closest('.member-group')?.dataset.group;
+        return category==='all' ? (group||'').trim().toLowerCase()!=='alumni' : group===category;
+      }).length;
       setCount(btn,n,n===1?'member':'members');
     });
   };
