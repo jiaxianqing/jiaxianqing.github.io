@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tools on Plant IDEA Lab</title>
+		<link>https://plant-idea.cc/tags/tools/</link>
+		<description>Recent content in Tools on Plant IDEA Lab</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://plant-idea.cc/tags/tools/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>PhyloIDEA - a new tool released!</title>
+				<link>https://plant-idea.cc/phyloidea-a-new-tool-released/</link>
+				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://plant-idea.cc/phyloidea-a-new-tool-released/</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;The &lt;strong&gt;PhyloIDEA&lt;/strong&gt; studio is released now. Welcome to visit, test, and provide feedback. Contacted by &lt;a href=&#34;https://plant-idea.cc/members/#xianqing-jia&#34;&gt;&lt;strong&gt;Xianqing&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;Preparing a phylogenetic tree for publication often involves switching between tools to visualize the tree, annotate it with biological data, and test evolutionary hypotheses. To bring these steps into a single workspace, we developed &lt;strong&gt;PhyloIDEA&lt;/strong&gt;, a browser-based platform for phylogenetic analysis and visualization. Users can compare tree topologies, map traits onto trees, quantify phylogenetic signal, and export editable figures for publication. We welcome researchers to try &lt;strong&gt;PhyloIDEA&lt;/strong&gt; and share their feedback.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

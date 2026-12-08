@@ -10,7 +10,7 @@
 		
 		
 		
-			<lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://plant-idea.cc/index.xml" rel="self" type="application/rss+xml" />
 			<item>
@@ -33,6 +33,13 @@
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://plant-idea.cc/members/jianbo-song/</guid>
 				<description>&lt;p&gt;&lt;strong&gt;Education:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;2022.9 – Present: Ph.D. Candidate, Northwest University&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Research interests:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Molecular Biology&lt;/li&gt;&#xA;&lt;li&gt;Plant Immunity&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Contact:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Email:&lt;/strong&gt; &lt;a href=&#34;mailto:jianbosongnwu@163.com&#34;&gt;jianbosongnwu@163.com&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;ORCID:&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;</description>
+			</item>
+			<item>
+				<title>PhyloIDEA</title>
+				<link>https://plant-idea.cc/resources/phyloidea/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://plant-idea.cc/resources/phyloidea/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Access:&lt;/strong&gt; &lt;a href=&#34;https://phyloidea.plant-idea.cc&#34;&gt;PhyloIDEA&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Citation:&lt;/strong&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Shuai Yuan</title>
@@ -306,6 +313,13 @@
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://plant-idea.cc/members/zhongman-li/</guid>
 				<description>&lt;p&gt;A graduate student in Biotechnology and Engineering at Northwest University.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Education:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;2026.09 – present: MS. in Biotechnology and Engineering, Northwest University&lt;/li&gt;&#xA;&lt;li&gt;2022.09 – 2026.06: B.S. in Biological Sciences, Xi′an University&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Research interests:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Bioinformatics and molecular biology&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Contact:&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>PhyloIDEA - a new tool released!</title>
+				<link>https://plant-idea.cc/phyloidea-a-new-tool-released/</link>
+				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://plant-idea.cc/phyloidea-a-new-tool-released/</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;The &lt;strong&gt;PhyloIDEA&lt;/strong&gt; studio is released now. Welcome to visit, test, and provide feedback. Contacted by &lt;a href=&#34;https://plant-idea.cc/members/#xianqing-jia&#34;&gt;&lt;strong&gt;Xianqing&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;Preparing a phylogenetic tree for publication often involves switching between tools to visualize the tree, annotate it with biological data, and test evolutionary hypotheses. To bring these steps into a single workspace, we developed &lt;strong&gt;PhyloIDEA&lt;/strong&gt;, a browser-based platform for phylogenetic analysis and visualization. Users can compare tree topologies, map traits onto trees, quantify phylogenetic signal, and export editable figures for publication. We welcome researchers to try &lt;strong&gt;PhyloIDEA&lt;/strong&gt; and share their feedback.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>PhytoStress - a new resource released!</title>
