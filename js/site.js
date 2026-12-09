@@ -79,6 +79,25 @@
   });
   qa('.directory-sidebar a[href^="#"]').forEach(link=>link.addEventListener('click',e=>{e.preventDefault();const dest=document.getElementById(decodeURIComponent(link.hash.slice(1)));dest?.scrollIntoView({behavior:'smooth',block:'start'})}));
 
+  // Load only the visible carousel image and (after it loads) the next image.
+  // Original photo links, existing intervals, and manual navigation are unchanged.
+  function hydrateSlide(slide){
+    const img=q('img',slide); if(!img)return null;
+    if(img.dataset.src){
+      img.loading='eager';
+      if(img.dataset.srcset){img.srcset=img.dataset.srcset;delete img.dataset.srcset;}
+      img.src=img.dataset.src;delete img.dataset.src;
+    }
+    return img;
+  }
+  function prepareSlide(slides,index){
+    const active=slides[index], img=hydrateSlide(active);
+    if(!img||slides.length<2)return;
+    const preloadNext=()=>{if(active.classList.contains('is-active'))hydrateSlide(slides[(index+1)%slides.length]);};
+    if(img.complete&&img.naturalWidth)preloadNext();
+    else img.addEventListener('load',preloadNext,{once:true});
+  }
+
   // Homepage: cycle through the latest project illustrations from Markdown.
   qa('.hero-science-carousel').forEach(carousel=>{
     const slides=qa('.hero-science-slide',carousel),dots=qa('[data-hero-dot]',carousel),counter=q('[data-hero-counter]',carousel),title=q('.hero-science-caption [data-hero-title]',carousel),desc=q('.hero-science-caption [data-hero-description]',carousel);
@@ -86,7 +105,7 @@
     let index=0,timer=null;
     const delay=carousel.hasAttribute('data-hero-auto')?Number(carousel.dataset.heroAuto):5200;
     const reduce=window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-    const show=i=>{index=(i+slides.length)%slides.length;slides.forEach((slide,n)=>{const isActive=n===index;slide.classList.toggle('is-active',isActive);slide.setAttribute('aria-hidden',String(!isActive));const slideLink=q('.hero-slide-link',slide);if(slideLink)slideLink.tabIndex=isActive?0:-1});dots.forEach((dot,n)=>{dot.classList.toggle('is-active',n===index);dot.setAttribute('aria-pressed',String(n===index))});if(counter)counter.textContent=`${String(index+1).padStart(2,'0')} / ${String(slides.length).padStart(2,'0')}`;if(title)title.textContent=slides[index].dataset.heroTitle||'';if(desc)desc.textContent=slides[index].dataset.heroDescription||''};
+    const show=i=>{index=(i+slides.length)%slides.length;slides.forEach((slide,n)=>{const isActive=n===index;slide.classList.toggle('is-active',isActive);slide.setAttribute('aria-hidden',String(!isActive));const slideLink=q('.hero-slide-link',slide);if(slideLink)slideLink.tabIndex=isActive?0:-1});dots.forEach((dot,n)=>{dot.classList.toggle('is-active',n===index);dot.setAttribute('aria-pressed',String(n===index))});if(counter)counter.textContent=`${String(index+1).padStart(2,'0')} / ${String(slides.length).padStart(2,'0')}`;if(title)title.textContent=slides[index].dataset.heroTitle||'';if(desc)desc.textContent=slides[index].dataset.heroDescription||'';prepareSlide(slides,index)};
     const stop=()=>{if(timer!==null){clearInterval(timer);timer=null;}};
     const start=()=>{stop();if(slides.length>1&&!reduce&&!document.hidden&&!carousel.matches(':hover')&&!carousel.matches(':focus-within')&&delay>=1000){timer=setInterval(()=>show(index+1),delay);}};
     dots.forEach((dot,i)=>dot.addEventListener('click',()=>{show(i);start()}));
@@ -106,6 +125,7 @@
       slides.forEach((slide,i)=>{let active=i===index;slide.classList.toggle('is-active',active);slide.setAttribute('aria-hidden',String(!active));const link=slide.querySelector('a');if(link)link.tabIndex=active?0:-1});
       dots.forEach((dot,i)=>{const active=i===index;dot.classList.toggle('is-active',active);dot.setAttribute('aria-pressed',String(active))});
       if(counter)counter.textContent=`${index+1} / ${slides.length}`;
+      prepareSlide(slides,index);
     };
     const pause=()=>{if(timer!==null){window.clearInterval(timer);timer=null}};
     const start=()=>{pause();if(interval>=1000&&!reducedMotion&&!document.hidden&&slides.length>1&&!carousel.matches(':hover')&&!carousel.matches(':focus-within'))timer=window.setInterval(()=>show(index+1),interval)};
